@@ -1,6 +1,6 @@
-Intel的优化手册出现的较晚，但是使用频率很高，而且难度较大，涉及到CPU微架构层面，Cache结构层面，编译器，程序设计各方面的知识体系。
+Intel的优化手册出现的较晚，但是使用频率很高，而且难度较大，涉及到CPU微架构层面，指令流水线，Cache结构层面，编译器，程序设计各方面的知识体系。这几本优化手册中分别对从386开始直至最新的Skylake CPU的微架构和指令流水线都做了详尽的介绍，非常具有参考价值。以后我们会专门开一个专题介绍Intel CPU的微架构和指令流水线的技术发展史。
 
-最初的优化手册是一篇应用文档，编号AP-526，文档名称Optimization’s For Intel’s 32-Bit Processors（Order#: 242816-001 1995年），指导386，486，Pentium 以及Pentium Pro上的优化。
+最初的优化手册是一篇应用文档，编号AP-526，文档名称Optimization’s For Intel’s 32-Bit Processors（Order#: 242816-001, 1995年），指导386，486，Pentium 以及Pentium Pro上的优化。
 
 随后1998/1999年 发布的参考手册，文档名为Intel® Architecture Optimization (Order#: 245127-001)，讲解对Pentium II和Pentium III的优化技术。
 
