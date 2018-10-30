@@ -1,12 +1,12 @@
 |Title |	Order#	|Page	|Publish	|Description|
 |------|---------------|-------------|-------------|-------------|
 |[The 8086 Family User's Manual](https://github.com/stkeke/IntelTech/wiki/8086-Based-System-Documentation#the-8086-family-users-manual)	|9800722	|748	|1979 Oct.	| |
-|**iAPX 86,88 User’s Manual**	|210201-001	|803	|1981 Aug.	|注1|
+|**[iAPX 86,88 User’s Manual](https://github.com/stkeke/IntelTech/wiki/8086-Based-System-Documentation/_edit#iapx-8688-users-manual)**	|210201-001	|803	|1981 Aug.	|注1|
 |iAPX 88 Book	|210200	|348	|1981 July	| |
 |iAPX 88 Book (with an introduction to the iAPX 188)|	210200-002	|354	|1983	| |
 |iAPX 86/88, 186/188 User's Manual: Programmer's Reference	|210911-001	|550  	|1983 May	||
 |iAPX 86/88, 186/188 User’s Manual: Hardware Reference	|210912-001	|353	|1985	||
-|**8086/8088 User's Manual Programmer's and Hardware** 	|240487-001	|N/A	|1989	|注2|
+|**[8086/8088 User's Manual Programmer's and Hardware](https://github.com/stkeke/IntelTech/wiki/8086-Based-System-Documentation/_edit#80868088-users-manual-programmers-and-hardware-reference)** 	|240487-001	|N/A	|1989	|注2|
 
 注1： 与Order#: 9800722手册一样，最后多了一个补充章节，详细介绍了iPAX86/20和iAPX88/20的数字协处理器的架构，指令集以及编程工具和示例。  
 注2：无电子版本，亚马逊美国有二手版本。
@@ -42,3 +42,22 @@ Order#: 9800722 Page: 748 Publish: 1979 October
 |8288 Bus Controller|Generate bus command signals|
 |8289 Bus Arbiter|Controls access of microprocessors to multi-master system bus|
 
+***
+# iAPX 86,88 User's Manual
+Order#: 210201-001 Page: 803 Publish: 1981 August  
+![210201-001](https://user-images.githubusercontent.com/6504403/47715232-19192800-dc7a-11e8-9515-fa8537fb4e34.png)  
+这本用户手册与Order#: 9800722手册一样，只是最后多了一个补充章节，详细介绍了iPAX86/20和iAPX88/20的数字协处理器的架构，指令集以及编程工具和示例。可以看作是9800722的升级版本。
+
+***
+# 8086/8088 User's Manual Programmer's and Hardware Reference
+
+Order#：240487-001 Page: N/A Publish: 1989  
+Language: English  
+ISBN-10: 1555120814  
+ISBN-13: 978-1555120818  
+
+![240487-001](https://user-images.githubusercontent.com/6504403/47715317-69908580-dc7a-11e8-86ef-22b19db8963c.png)  
+
+本书是纯8086/8088的PRM和HRM。还附赠了8087 NPX的PRM和HRM。这本书出版于8086诞生后的第十年，估计是最后一版了。  
+没有找到相应的电子书。亚马逊美国有卖二手的。  
+https://www.amazon.com/Manual-Programmers-Hardware-Reference-240487-001/dp/1555120814/ref=sr_1_6?s=books&ie=UTF8&qid=1540635591&sr=1-6 
