@@ -13,3 +13,21 @@ Pentium的文档更加庞大，开发手册形成了基本的3卷本雏形，但
 | Pentium™ Processor User’s Manual Volume 3: Architecture and Programming Manual                                          | 241430     | 1056 | 1993    |             |
 | **Pentium® Processor Family Developer’s Manual Volume 3: Architecture and programming Manual**                              | 241430-004 | 1058 | 1995    |             |
 | **Pentium™ Processors and Related Products**                                                                                | 241732     | 874  | 1995    | Data book   |
+
+***
+# Pentium® Processor Family Developer’s Manual Volume 1: Pentium® Processors
+Order#: 241428-004 Page: 688 Publish: 1995  
+![241428-004](https://user-images.githubusercontent.com/6504403/47832436-77581f00-ddd0-11e8-9c60-db850a439f69.png)  
+
+# Pentium® Processor Family Developer’s Manual Volume 2: 82496/82497/82498 Cache Control and 82491/82492/82493 Cache SRAM
+Order#: 241429-004 Page: 740 Publish: 1995  
+![241429-004](https://user-images.githubusercontent.com/6504403/47832459-a373a000-ddd0-11e8-9314-cfac31d93efa.png)  
+
+# Pentium® Processor Family Developer’s Manual Volume 3: Architecture and programming Manual
+Order#: 241430-004 Page: 1058 Publish: 1995  
+![241430-004](https://user-images.githubusercontent.com/6504403/47832464-aa021780-ddd0-11e8-9571-50a89823b028.png)  
+
+# Pentium™ Processors and Related Products
+Order#: 241732  Page: 874 Publish: 1995  
+![241732](https://user-images.githubusercontent.com/6504403/47832469-af5f6200-ddd0-11e8-83ef-12b3256e7bec.png)  
+
