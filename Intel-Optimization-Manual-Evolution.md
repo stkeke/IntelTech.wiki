@@ -10,10 +10,9 @@ Intel的优化手册出现的较晚，但是使用频率很高，而且难度较
 
 **The History of Optimization Manual**  
 
-|Document	|Description|
-|-|-|
-|Optimization's For Intel's 32-Bit Processors  (Order#: 242816-001) |Optimization Guide for i386, i486, Pentium(R), and Pentium Pro processors |
-|Intel(R) Architecture Optimization Reference Manual  (Order#: 245127-001)|Optimization Guide for Pentium(R) II and Pentium III processors|
-|Intel(R) Pentium(R) 4 Processor Optimization Reference Manual  (Order#: 248966)|Optimization Guide for Pentium(R) 4 processor|
-|[Intel® 64 and IA-32 architectures optimization reference manual  (Order#: 248966-040)](https://software.intel.com/en-us/articles/intel-sdm#optimization)	|Intel® 64 and IA-32 architectures optimization reference manual provides information on Intel® Core™ processors, NetBurst microarchitecture, and other recent Intel® microarchitectures. It describes code optimization techniques to enable you to tune your application for highly optimized results when run on Intel® Atom™, Intel® Core™ i7, Intel® Core™, Intel® Core™2 Duo, Intel® Core™ Duo, Intel® Xeon®, Intel® Pentium® 4, and Intel® Pentium® M processors.|
-
+|Document	|Order#/Publish|Description|
+|-|-|-|
+|Optimization's For Intel's 32-Bit Processors|Order#: 242816-001  1995 Oct |Optimization Guide for i386, i486, Pentium(R), and Pentium Pro processors |
+|Intel(R) Architecture Optimization Reference Manual|Order#: 245127-001  1999|Optimization Guide for Pentium(R) II and Pentium III processors|
+|Intel(R) Pentium(R) 4 Processor Optimization Reference Manual|Order#: 248966  2001|Optimization Guide for Pentium(R) 4 processor|
+|[Intel® 64 and IA-32 architectures optimization reference manual](https://software.intel.com/en-us/articles/intel-sdm#optimization)|Order#: 248966-040  2018 May|Intel® 64 and IA-32 architectures optimization reference manual provides information on Intel® Core™ processors, NetBurst microarchitecture, and other recent Intel® microarchitectures. It describes code optimization techniques to enable you to tune your application for highly optimized results when run on Intel® Atom™, Intel® Core™ i7, Intel® Core™, Intel® Core™2 Duo, Intel® Core™ Duo, Intel® Xeon®, Intel® Pentium® 4, and Intel® Pentium® M processors.|
