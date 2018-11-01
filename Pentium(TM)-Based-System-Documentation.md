@@ -7,12 +7,12 @@ Pentium的文档更加庞大，开发手册形成了基本的3卷本雏形，但
 | Title                                                                                                                   | Order#     | Page | Publish | Description |
 |-------------------------------------------------------------------------------------------------------------------------|------------|------|---------|-------------|
 | Pentium™ Processor User’s Manual Volume 1 Pentium Processor Data Book                                                   | 241428     | 302  | 1993    |             |
-| **Pentium® Processor Family Developer’s Manual: Volume 1: Pentium® Processors**                                             | 241428-004 | 688  | 1995    |             |
+| **[Pentium® Processor Family Developer’s Manual: Volume 1: Pentium® Processors](https://github.com/stkeke/IntelTech/wiki/Pentium(TM)-Based-System-Documentation#pentium-processor-family-developers-manual-volume-1-pentium-processors)**                                             | 241428-004 | 688  | 1995    |             |
 | Pentium™ Processor User’s Manual Volume 2: 82496 Cache Controller and 82491 Cache SRAM Data Book                        | 241429     | 480  | 1993    |             |
-| **Pentium® Processor Family Developer’s Manual Volume 2: 82496/82497/82498 Cache Control and 82491/82492/82493 Cache SRAM** | 241429-004 | 740  | 1995    |             |
+| **[Pentium® Processor Family Developer’s Manual Volume 2: 82496/82497/82498 Cache Control and 82491/82492/82493 Cache SRAM](https://github.com/stkeke/IntelTech/wiki/Pentium%28TM%29-Based-System-Documentation/_edit#pentium-processor-family-developers-manual-volume-2-824968249782498-cache-control-and-824918249282493-cache-sram)** | 241429-004 | 740  | 1995    |             |
 | Pentium™ Processor User’s Manual Volume 3: Architecture and Programming Manual                                          | 241430     | 1056 | 1993    |             |
-| **Pentium® Processor Family Developer’s Manual Volume 3: Architecture and programming Manual**                              | 241430-004 | 1058 | 1995    |             |
-| **Pentium™ Processors and Related Products**                                                                                | 241732     | 874  | 1995    | Data book   |
+| **[Pentium® Processor Family Developer’s Manual Volume 3: Architecture and programming Manual](https://github.com/stkeke/IntelTech/wiki/Pentium%28TM%29-Based-System-Documentation/_edit#pentium-processor-family-developers-manual-volume-3-architecture-and-programming-manual)**                              | 241430-004 | 1058 | 1995    |             |
+| **[Pentium™ Processors and Related Products](https://github.com/stkeke/IntelTech/wiki/Pentium%28TM%29-Based-System-Documentation/_edit#pentium-processors-and-related-products)**                                                                                | 241732     | 874  | 1995    | Data book   |
 
 ***
 # Pentium® Processor Family Developer’s Manual Volume 1: Pentium® Processors
