@@ -1,6 +1,5 @@
 # An Unofficial Guide for Intel CPU-related Document Reading
-## including history and evolution
-Author: Tony Su Email: stkeke@gmail.com  
+Author: Tony Su  <stkeke@gmail.com>
 
 [Why This Guide?](https://github.com/stkeke/IntelTech/wiki/Why-This-Guide)
 
