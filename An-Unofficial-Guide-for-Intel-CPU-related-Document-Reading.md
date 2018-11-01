@@ -1,4 +1,4 @@
-# A Guide for Intel CPU-related Document
+# An Unofficial Guide for Intel CPU-related Document Reading
 ## including history and evolution
 Author: Tony Su Email: stkeke@gmail.com  
 
