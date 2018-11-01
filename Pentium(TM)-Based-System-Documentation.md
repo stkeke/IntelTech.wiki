@@ -1,0 +1,15 @@
+Pentium的文档更加庞大，开发手册形成了基本的3卷本雏形，但是每卷本所讲内容和目前的文档结构有巨大差异，还出现了一个针对Pentium处理器的优化手册。 
+
+从Pentium开始，文档标题中开始使用processor这个词，没有沿用在i486上的microprocessor。大约从Pentium开始，Intel认为自己的 CPU已经不再是“微处理器“了。 
+
+1993年发布的Pentium文档叫做Pentium™ Processor’s User Manual 3卷本，后来在1995年发布Pentium新文档的时候，名称改成了Pentium® Processor Family Developer’s Manual 3卷本，然后文档的Order Number依然相同。由此可以看出只是书名有所变化，内容有所扩充，依然属于同一文档。
+
+| Title                                                                                                                   | Order#     | Page | Publish | Description |
+|-------------------------------------------------------------------------------------------------------------------------|------------|------|---------|-------------|
+| Pentium™ Processor User’s Manual Volume 1 Pentium Processor Data Book                                                   | 241428     | 302  | 1993    |             |
+| **Pentium® Processor Family Developer’s Manual: Volume 1: Pentium® Processors**                                             | 241428-004 | 688  | 1995    |             |
+| Pentium™ Processor User’s Manual Volume 2: 82496 Cache Controller and 82491 Cache SRAM Data Book                        | 241429     | 480  | 1993    |             |
+| **Pentium® Processor Family Developer’s Manual Volume 2: 82496/82497/82498 Cache Control and 82491/82492/82493 Cache SRAM** | 241429-004 | 740  | 1995    |             |
+| Pentium™ Processor User’s Manual Volume 3: Architecture and Programming Manual                                          | 241430     | 1056 | 1993    |             |
+| **Pentium® Processor Family Developer’s Manual Volume 3: Architecture and programming Manual**                              | 241430-004 | 1058 | 1995    |             |
+| **Pentium™ Processors and Related Products**                                                                                | 241732     | 874  | 1995    | Data book   |
