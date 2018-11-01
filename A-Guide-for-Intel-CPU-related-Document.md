@@ -1,5 +1,8 @@
-Intel CPU Document History & Evolution  
+# A Guide for Intel CPU-related Document
+## including history and evolution
 Author: Tony Su Email: stkeke@gmail.com  
+
+[Why This Guide?](https://github.com/stkeke/IntelTech/wiki/Why-This-Guide)
 
 [Intel Optimization Manual Evolution](https://github.com/stkeke/IntelTech/wiki/Intel-Optimization-Manual-Evolution)  
 
