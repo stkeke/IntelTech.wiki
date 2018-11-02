@@ -1,7 +1,7 @@
 |Title |	Order#	|Page	|Publish	|Description|
 |------|---------------|-------------|-------------|-------------|
 |[The 8086 Family User's Manual](https://github.com/stkeke/IntelTech/wiki/8086-Based-System-Documentation#the-8086-family-users-manual)	|9800722	|748	|1979 Oct.	| |
-|**[iAPX 86,88 User’s Manual](https://github.com/stkeke/IntelTech/wiki/8086-Based-System-Documentation/_edit#iapx-8688-users-manual)**	|210201-001	|803	|1981 Aug.	|注1|
+|**[iAPX 86,88 User’s Manual](https://github.com/stkeke/IntelTech/wiki/8086-Based-System-Documentation#iapx-8688-users-manual)**	|210201-001	|803	|1981 Aug.	|注1|
 |iAPX 88 Book	|210200	|348	|1981 July	| |
 |iAPX 88 Book (with an introduction to the iAPX 188)|	210200-002	|354	|1983	| |
 |iAPX 86/88, 186/188 User's Manual: Programmer's Reference	|210911-001	|550  	|1983 May	||
