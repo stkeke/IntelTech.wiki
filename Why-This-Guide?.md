@@ -12,5 +12,6 @@ CPU的高集成度是逐步演进出来的，手册也随着相应的变的复�
 
 另一个例子是在2018年最新版的Intel Software Developer Manual Volume 1: Basic Architecture中的第二章Intel 64 and IA-32 Architectures中的第2-28页中介绍Intel 286和Intel 386DX processor的表格中最后一列有一个小小的Note3，可是当你真的翻到表格最后找Note 3的时候想了解286/386的Cache的时候，你会发惊奇的发现，只有Note1和Note2的文本了，Note3不知道在何时被无意中删掉了。这个时候，唯一的办法恐怕就是去查看历史文档，才能一睹Note3的真容。
 
-接下来我们会讲一下Intel手册的大致分类，帮助读者对浩渺的文档库有个提纲挈领的了解，然后再按照时代的发展顺序深入的讲解每个手册，直至最新版本。
+接下来我们会讲一下Intel手册的大致分类，帮助读者对浩渺的文档库有个提纲挈领的了解，然后再按照时代的发展顺序深入的讲解每个手册，直至最新版本。  
+[Intel手册的分类](https://github.com/stkeke/IntelTech/wiki/Categorization-of-Intel-Documentation)
 
