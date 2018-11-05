@@ -21,6 +21,10 @@ Data Sheet和Data Book都是用于定义设备的电气参数规范，但是Data
 下面的这张截图中是文档变化的说明  
 ![doc-change](https://user-images.githubusercontent.com/6504403/47972160-665f2480-e0d4-11e8-8574-af246cf2b739.png)
 
+ 
+至Pentium时代起，Handbook似乎又改名成为了Data Book。1993年出版的Pentium User Manual卷1的Literature说明页中使用的是handbook名称，但是在1995出版的Pentium Processor Family Developer’s Manual卷1的Literature说明页中使用的就是databook名称了。如下图所示：  
+![handbook2databook](https://user-images.githubusercontent.com/6504403/47973209-2ef57580-e0de-11e8-80c4-4fcc92d2abc6.png)  
+
 Application Note通常篇幅不大，通常就某个技术专题讲解，例如AP-67 8086 System Design讲解如何设计基于8086 CPU的系统，AP-61 Multitasking for the 8086讲解8086上的多任务实现。Application Note有时候会简写成AP-XXX，偶尔也可能会简写成AN-XXX，XXX代表一个数字序号。与某个设备相关联的Application Note可能会以附录的形式出现在设备手册后，以方便参考和查阅。
 
 Manual可以进一步按照功能和用途来划分，更容易理清条理，掌握Intel文档的细分，从而更加快速的定位所需的章节或者文档。不管是组合成册出版，还是单独发行，或者按需发行，Intel的manual可以大致分成四个系列 --- 程序员参考手册（Programmer’s Reference Manual, PRM），指令参考手册(Instruction Set Reference，ISR)和硬件参考手册（Hardware Reference Manual, HRM）以及后来针对不同CPU型号出版的优化手册(Optimization Manual, OM)。
