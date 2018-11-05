@@ -1,5 +1,5 @@
 # An Unofficial Guide for Intel CPU-related Document Reading
-Author: Tony Su  <stkeke@gmail.com>
+Author: Tony Su  <tony.su.books@gmail.com>
 
 [Why This Guide?](https://github.com/stkeke/IntelTech/wiki/Why-This-Guide%3F)
 
