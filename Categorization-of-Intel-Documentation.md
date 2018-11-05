@@ -40,9 +40,9 @@ Guide文档通常是指操作系统/系统软件编写指南(OS/System Writer’
 但是到了80286时代，我们就可以清晰地看到286的文档包括独立发行的PRM，HRM，OSWG，Data Sheet和周边设备手册。其中286的PRM有多个版本，1983版只有286的PRM，1985年在附录中补充了287数字协处理器的PRM，1987版则正式出版为80286 and 80287 PRM。由于保护模式的引入，为多任务操作系统了硬件级别的支持，还单独出版了一本《iAPX 286 Operating Systems Writer’s Guide》，到386时代，除了PRM和HRM，还单独出版了《80386 System Software Writer’s Guide》
 
 接下来我们会详细讲解每一类参考所包含的内容，以方便大家可以按图索骥，快速找到自己需要的文档以及定位相应的章节。  
-[Programmer's Reference Manual - PRM](https://github.com/stkeke/IntelTech/wiki/PRM)  
-[Hardware Reference Manual - HRM](https://github.com/stkeke/IntelTech/wiki/HRM)  
-[Instruction Set Reference - ISR](https://github.com/stkeke/IntelTech/wiki/ISR)  
+[Programmer's Reference Manual - PRM](https://github.com/stkeke/IntelTech/wiki/Programmer's-Reference-Manual)  
+[Hardware Reference Manual - HRM](https://github.com/stkeke/IntelTech/wiki/Hardware-Reference-Manual)  
+[Instruction Set Reference - ISR](https://github.com/stkeke/IntelTech/wiki/Instruction-Set-Reference)  
 [Optimization Manual - OM](https://github.com/stkeke/IntelTech/wiki/Intel-Optimization-Manual-Evolution)  
 
 |FAQ|
