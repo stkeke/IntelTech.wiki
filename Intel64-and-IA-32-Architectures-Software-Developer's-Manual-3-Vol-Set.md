@@ -40,10 +40,16 @@
 | IA-32 Intel® Architecture Software Developer’s Manual Volume 2: Instruction Set Reference (2-vol set) | 253666-021<BR>253667-021 | 744<BR>612 | 2006 September |             |
 | IA-32 Intel® Architecture Software Developer’s Manual Volume 3: System Programming Guide (2-vol set)  | 253668-021<BR>253669-021 | 640<BR>610 | 2006 October   |             |
 
-* 自此，SDM的Order#和文档标题没有更改过，直至目前最新的版本。
+* 自此，SDM的Order#和文档标题没有更改过，直至目前最新的版本。  
+https://software.intel.com/en-us/articles/intel-sdm  
 
 | Title                                                                                                                             | Order#       | Page | Publish  | Description |
 |-----------------------------------------------------------------------------------------------------------------------------------|--------------|------|----------|-------------|
 | Intel® 64 and IA-32 architectures software developer's manual volume 1: Basic architecture                                        | 253665-067US | 482  | 2018 May |             |
 | Intel® 64 and IA-32 architectures software developer's manual combined volumes 2A, 2B, 2C, and 2D: Instruction set reference, A-Z | 325383-067US | 2226 | 2018 May |             |
 | Intel® 64 and IA-32 architectures software developer's manual combined volumes 3A, 3B, 3C, and 3D: System programming guide       | 325384-067US | 1680 | 2018 May |             |
+
+
+
+
+
