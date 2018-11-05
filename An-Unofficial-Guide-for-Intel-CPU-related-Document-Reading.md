@@ -1,7 +1,8 @@
 # An Unofficial Guide for Intel CPU-related Document Reading
 Author: Tony Su  <tony.su.books@gmail.com>
 
-[Why This Guide?](https://github.com/stkeke/IntelTech/wiki/Why-This-Guide%3F)
+[Why This Guide?](https://github.com/stkeke/IntelTech/wiki/Why-This-Guide%3F)  
+[Categorization of Intel Documentation](https://github.com/stkeke/IntelTech/wiki/Categorization-of-Intel-Documentation)  
 
 [Intel Optimization Manual Evolution](https://github.com/stkeke/IntelTech/wiki/Intel-Optimization-Manual-Evolution)  
 
