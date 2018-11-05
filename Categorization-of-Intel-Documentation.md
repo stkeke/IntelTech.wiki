@@ -3,31 +3,20 @@ Intel出版的各类文档包括Manual, Handbook, Guide, Data Sheet, Data Book�
 Manual和Handbook在中文里都翻译作“手册”，但是这两种手册有细微的差别，从用途上来看，Manual中提供设备的接口和使用信息，告诉读者如何做，如何用；Handbook提供设备规范文档，可以作为手头的参考书，需要的时候查询使用，即设备的Data Sheet/Specification的合集。
 
 Data Sheet和Data Book都是用于定义设备的电气参数规范，但是Data Sheet往往单独发布，Data Book会把多种相关的设备组合成册出版。早期的Data Sheet包含在Component Data Catalog手册中，似乎没有Order#，以年份区分版本。现在还能搜索到的Catalog包括：  
-Intel Component Data Catalog 1978  
-Intel Component Data Catalog 1979  
-Intel Component Data Catalog 1981  
-Intel Component Data Catalog 1982  
-Systems Data Catalog 1981  
+
+|Earlier Catalog |
+|-|
+|Intel Component Data Catalog 1978<BR>Intel Component Data Catalog 1979<BR>Intel Component Data Catalog 1981<BR>Intel Component Data Catalog 1982<BR>Systems Data Catalog 1981|
 
 从1983年起，Intel的Catalog手册过度更名为按产品线分类的各种handbook手册。例如下列手册，只是名称改了，功能与上述的catalog手册一致。
 
-Intel Microprocessors and Peripherals Handbook 1983  
-Intel Microprocessor and Peripheral Handbook Volume 2 1987   
-Intel Microprocessors and Peripheral Handbook Volume 1 1988  
-Intel Microprocessor and Peripheral Handbook Vol 1 1989  
-Intel Microprocessor and Peripheral Handbook Volume 2 1989  
-
-Memory Component Handbook 1983 
-Intel Memory Components Handbook 1984  
-Intel Software Handbook 1984  
-Intel Software Handbook 1985  
-
-Intel Microsystem Components Handbook Volume 1 1984  
-Intel Microsystem Components Handbook Volume 2 1984  
-Intel Microsystem Components Handbook Volume 1 1985  
-Intel Microsystem Components Handbook Volume 2 1985  
-
-Microsystem Components Handbook Peripherals Volume 2 1986  
+|Later Handbook |
+|-|
+|Intel Microprocessors and Peripherals Handbook 1983<BR>Intel Microprocessor and Peripheral Handbook Volume 2 1987<BR>Intel Microprocessors and Peripheral Handbook Volume 1 1988<BR>Intel Microprocessor and Peripheral Handbook Vol 1 1989<BR>Intel Microprocessor and Peripheral Handbook Volume 2 1989|  
+|Memory Component Handbook 1983 <BR> Intel Memory Components Handbook 1984  |
+|Intel Software Handbook 1984  <BR> Intel Software Handbook 1985  |
+| Intel Microsystem Components Handbook Volume 1 1984  <BR>Intel Microsystem Components Handbook Volume 2 1984  <BR> Intel Microsystem Components Handbook Volume 1 1985  <BR> Intel Microsystem Components Handbook Volume 2 1985  <BR> |
+|Microsystem Components Handbook Peripherals Volume 2 1986  |
 
 下面的这张截图中是文档变化的说明  
 ![doc-change](https://user-images.githubusercontent.com/6504403/47972160-665f2480-e0d4-11e8-8574-af246cf2b739.png)
@@ -51,6 +40,10 @@ Guide文档通常是指操作系统/系统软件编写指南(OS/System Writer’
 但是到了80286时代，我们就可以清晰地看到286的文档包括独立发行的PRM，HRM，OSWG，Data Sheet和周边设备手册。其中286的PRM有多个版本，1983版只有286的PRM，1985年在附录中补充了287数字协处理器的PRM，1987版则正式出版为80286 and 80287 PRM。由于保护模式的引入，为多任务操作系统了硬件级别的支持，还单独出版了一本《iAPX 286 Operating Systems Writer’s Guide》，到386时代，除了PRM和HRM，还单独出版了《80386 System Software Writer’s Guide》
 
 接下来我们会详细讲解每一类参考所包含的内容，以方便大家可以按图索骥，快速找到自己需要的文档以及定位相应的章节。  
+[Programmer's Reference Manual - PRM](https://github.com/stkeke/IntelTech/wiki/PRM)  
+[Hardware Reference Manual - HRM](https://github.com/stkeke/IntelTech/wiki/HRM)  
+[Instruction Set Reference - ISR](https://github.com/stkeke/IntelTech/wiki/ISR)  
+[Optimization Manual - OM](https://github.com/stkeke/IntelTech/wiki/Intel-Optimization-Manual-Evolution)  
 
 |FAQ|
 |-|
