@@ -1,4 +1,4 @@
-# An Unofficial Guide for Intel CPU-related Document Reading
+# An Unofficial Guide to Intel CPU-related Document Reading
 Author: Tony Su  <tony.su.books@gmail.com>
 
 [Why This Guide?](https://github.com/stkeke/IntelTech/wiki/Why-This-Guide%3F)  
