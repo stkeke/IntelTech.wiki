@@ -16,6 +16,6 @@ Author: Tony Su  <tony.su.books@gmail.com>
 [Intel Pentium-II Based System Documentation](https://github.com/stkeke/IntelTech/wiki/Pentium-II-Based-System-Documentation)  
 [Intel Pentium-III Based System Documentation](https://github.com/stkeke/IntelTech/wiki/Pentium-III-Based-System-Documentation)  
 [Intel Pentium-4 Based System Documentation](https://github.com/stkeke/IntelTech/wiki/Pentium-4-Based-System-Documentation)  
-[Intel Post-Pentium Based System Documentation](https://github.com/stkeke/IntelTech/wiki/Post-Pentium-Based-System-Documentation)  
+[Intel Post-Pentium-Pro Based System Documentation (Intel SDM 3-Vol Set)](https://github.com/stkeke/IntelTech/wiki/Post-Pentium-Pro-Based-System-Documentation)  
 
 
